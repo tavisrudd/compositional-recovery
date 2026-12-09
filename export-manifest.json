@@ -1,5 +1,5 @@
 {
-  "content_sha256": "1407ced52423271316d71209f8a8b9e329f9131a7731ef29991cc64c68a1f196",
+  "content_sha256": "f7203d3cd98c5d12be16ee0ac0086a786617b2ccff5112e141ec74644d66465f",
   "excluded_path_count": 4,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -44,17 +44,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "889fca957f8541be20fd3fb833537b235d4123105983fc0531f8d4fd1fd745ce",
+      "sha256": "9531db36e1ed3128787e18df1c60d1d4e5ce15d2dbfdc98d29d0d8e868d6f131",
       "source_blob": null
     },
     {
-      "bytes": 10031,
+      "bytes": 10020,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "6dd603bdc3746c416414d72c0216c24e803188259e515075f8728a49fc16a278",
-      "source_blob": "af90b6f854e6fa76d15bc340f929cc3de505678a"
+      "sha256": "4f7abe38f35058bd43228dcf62a7babbf79ae14ed9250509ebbd8e8d735fcc4f",
+      "source_blob": "c6122d212a71742d2db1451da64a20b10e1edb5b"
     },
     {
       "bytes": 12472,
@@ -66,22 +66,22 @@
       "source_blob": "8ffbd291a792a43638bf7cd2cbaa16f1271986aa"
     },
     {
-      "bytes": 345579,
+      "bytes": 345561,
       "mode": "100644",
       "path": "compositional_recovery.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "0d22389d5bb3414ce2f31fa2eca2bf3720a09c3535c69fcedd8b16df5a785eca",
-      "source_blob": "dc4fe479a58e33677f726dff6db591da11aa6cf9"
+      "sha256": "2e87fefb109ef74e8152bc9891ba78544d00518e8e636080ea1877db64f40eb5",
+      "source_blob": "6a3e4cfdb65705eb57735edcd5f001ca813c7cb3"
     },
     {
-      "bytes": 15673,
+      "bytes": 15662,
       "mode": "100644",
       "path": "compositional_recovery.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "f72aba393b146133d31caf7ffcbdc02dd599e0f76460ff82da642d3fe096124c",
-      "source_blob": "a6738be0b18a6d3701d161497e4ea132e063be2a"
+      "sha256": "72d53f975d09edd93e61f24d7e3388d0107e067d8ad8c5fe37d4087fde3e0b49",
+      "source_blob": "8023c413808442092daa611f9e2616f1f69d300e"
     },
     {
       "bytes": 2294,
@@ -516,13 +516,13 @@
       "source_blob": "5678bc27cbbc2f54a81fdb622e35b9a6838890ba"
     },
     {
-      "bytes": 11963,
+      "bytes": 11966,
       "mode": "100644",
       "path": "verification/verify_release.py",
       "rewrites": [],
       "role": "verification",
-      "sha256": "b55b5c7558e8d59e83686b909d3976ce37fae1bc1ab1a52bb8d6d24c2befd89c",
-      "source_blob": "28938cdf8a2ffe32ffa84176af737dcba33b8981"
+      "sha256": "6d38a663036fddfdb3ea5cc3b16521f83720861f8d7516783505e00a0ac15a90",
+      "source_blob": "e2c8d3d4063f656f33a2ccd9f405f06ef50ecf28"
     }
   ],
   "github": "tavisrudd/compositional-recovery",
