@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -26,6 +27,10 @@ EXPECTED_TOOLCHAIN = "leanprover/lean4:v4.32.0-rc1"
 EXPECTED_MATHLIB = "571b8a8e54219b4d393f75f4b8653fac08197fcc"
 EXPECTED_AXIOMS = {"Classical.choice", "Quot.sound", "propext"}
 DISTRIBUTION = PAPER / "verification" / "distribution-files.txt"
+GUIDE_BINARIES = {
+    "visual_proof/guide.pdf",
+    *(f"visual_proof/pages/page-{n}.png" for n in range(1, 10)),
+}
 WARNING_RE = re.compile(
     r"LaTeX Warning|Package .* Warning|Overfull|Underfull|"
     r"undefined references|undefined citations",
@@ -85,12 +90,13 @@ def public_text_files() -> list[Path]:
     return [
         PAPER / relative
         for relative in distribution_paths()
-        if relative != "compositional_recovery.pdf"
+        if relative != "compositional_recovery.pdf" and relative not in GUIDE_BINARIES
     ]
 
 
 def check_public_surface() -> None:
     paths = distribution_paths()
+    require(GUIDE_BINARIES.issubset(paths), "incomplete visual guide inventory")
     for relative in paths:
         require((PAPER / relative).is_file(), f"missing distributed file {relative}")
     repository = run(["git", "rev-parse", "--show-toplevel"], PAPER)
@@ -297,6 +303,12 @@ def main() -> int:
     args = parser.parse_args()
 
     check_public_surface()
+    guide_hashes = (PAPER / "verification/guide.sha256").read_text(encoding="ascii")
+    expected = "".join(
+        f"{hashlib.sha256((PAPER / name).read_bytes()).hexdigest()}  {name}\n"
+        for name in sorted(GUIDE_BINARIES)
+    )
+    require(guide_hashes == expected, "visual guide checksum or inventory mismatch")
     check_metadata_and_formal_boundary()
     examples = run(["python3", "verification/replay_examples.py", "--check"], PAPER)
     require(examples.returncode == 0,

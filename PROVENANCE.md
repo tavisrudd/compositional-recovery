@@ -1,7 +1,7 @@
 # Export provenance
 
 - Public repository: `https://github.com/tavisrudd/compositional-recovery`
-- Exported-content SHA-256: `4db9d1e9616bf0c30f5e67545fc04a6a7716a05038d639ecfb380e6af5e4c9b8`
+- Exported-content SHA-256: `0bb368d8f15089944802b3d8c0779df0d3a7bf986f4f5b464d3369b0c51340dc`
 - Export method: deterministic, content-addressed source materialization.
 - File hashes are recorded in `export-manifest.json`; the public Git commit is the repository's own `git rev-parse HEAD`.
 - Private source-authority and exporter-registry identifiers are deliberately not part of this public provenance record.
