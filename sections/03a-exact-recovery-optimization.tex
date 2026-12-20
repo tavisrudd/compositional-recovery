@@ -73,6 +73,7 @@ Only the target leaf table changes: its zero-label entry becomes $\infty$.
 The value $\mu_a(0)=4$ is then attained by child labels $(1,1)$, lifting
 the second label to $y_{a21}$ or $y_{a22}$.
 
+\ReaderScope{par:common-binary-label}{Common outer label}%
 At the top, orthogonality to $(u,v,u+v)$ requires
 $X_a=X_b=X_c=\varepsilon$.  Hence the full repair price is
 \[
@@ -83,6 +84,7 @@ $X_a=X_b=X_c=\varepsilon$.  Hence the full repair price is
                  \min\{4,2\}=2,&\text{after the failure}.
    \end{cases}
 \]
+\ReaderScopeEnd %
 Initially the minimizing outer label is $(0,0,0)$ and the lifted equation is
 $y_{a11}+y_{a12}=0$.  After failure it is $(1,1,1)$; each $A$ block uses
 child labels $(1,0)$.  In block $a$ the target alone realizes the first
@@ -139,7 +141,7 @@ If every label is enumerated, put $Q=q^{mt}$ and $S=q^{st}$.  The direct
 table algorithm uses $O(NQS)$ min--sum transitions, $O(Q)$ working cost
 memory, and $O(NQ)$ predecessor entries when one minimizing witness is retained
 for each finite table entry.
-\end{proposition}
+\end{proposition}\ReaderCites{AjiMcEliece2000}
 
 \begin{proof}
 After $i$ blocks, $D_i(c)$ is the least sum of inner support costs among
@@ -248,6 +250,7 @@ sets of $F$ recover $\mathcal M$.  Prices zero on $A$ and one outside $A$
 satisfy $\pi_{\mathcal M}(p)=0$ exactly when $F(A)=1$, including the
 empty-family case.  Finally deterministic survival vectors recover every
 $F(A)$ from reliability.  These implications prove the assertion.
+%
 \proves{prop:pricing-availability-equivalence}%
 \end{proof}
 
@@ -311,7 +314,7 @@ $O(nq^{2tw})$ pair combinations, in addition to scanning the local tables
 and polynomial linear algebra.  For a finite optimum it returns an attaining
 lift when local lifts are supplied.  A separate integer support budget $r$
 increases the bound to $O(n(r+1)^2q^{2tw})$ combinations.
-\end{proposition}
+\end{proposition}\ReaderCites{Kashyap2007}
 
 \begin{proof}
 If the displayed affine set is nonempty, subtract any one of its elements.

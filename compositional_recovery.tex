@@ -39,6 +39,8 @@
 \newcommand{\qbinom}[2]{\genfrac{[}{]}{0pt}{}{#1}{#2}_q}
 \input{formal-annotations}
 
+\input{reader-annotations}
+
 \title{Exact Compositional Transfer of Bounded Linear Recovery}
 \author{Tavis Rudd}
 \date{December 2026}
@@ -64,7 +66,7 @@ characterizes when reliability transfers for all availability laws and
 when fractional and integral support allocations transfer for all capacities.
 \end{abstract}
 
-\section{Introduction}
+\section{Introduction}\label{sec:introduction}
 
 A failed coded symbol may have several linear repairs.  Choosing one with
 few helpers answers a local question; composing that repair with another
@@ -167,7 +169,7 @@ and fix a block $j$ onto which $O$ projects nontrivially.  Minimize over all $t$
 $T\leq W_P$ and all recovery systems for $T$ using at least one helper
 outside block $j$. This minimum is $\Gamma_{j,t}(O,I)$.  Hence confinement through radius $r$ of every such
 system holds exactly when $r<\Gamma_{j,t}(O,I)$.
-\end{theorem}
+\end{theorem}\ReaderPlate{1}\ReaderInteractive{helpers}
 
 Every global recovery induces a compatible family of block functionals.
 When that family is nonzero, fixing it lets the blocks minimize independently.

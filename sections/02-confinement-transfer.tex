@@ -33,7 +33,7 @@ Restriction of $G_J$ gives an exact sequence
  \xrightarrow{G_J}W_P\longrightarrow0.
  \label{eq:associated-exact-sequence}
 \end{equation}
-\end{proposition}
+\end{proposition}\ReaderPlate{3}\ReaderInteractive{pair}
 
 \begin{proof}
 By definition, $K_P=\ker G_J$ is contained in
@@ -131,7 +131,7 @@ with subspaces
 \]
 while normalization on the chosen recovered subspace $T\leq W_P$ is a linear
 section of $G_P$ over $T$.
-\end{theorem}
+\end{theorem}\ReaderCites{LuoEtAl2005}
 
 \begin{proof}
 Let a normalized system recover a $t$-dimensional subspace $T\leq W_P$.
@@ -184,7 +184,7 @@ Consequently,
 \]
 Thus $K_s$ is the maximum number of independent target linear combinations
 recoverable from a fixed budget of $s$ helpers.
-\end{proposition}
+\end{proposition}\ReaderCites{LuoEtAl2005}
 
 \begin{proof}
 Fix $H$.  Restrict the exact map~\eqref{eq:associated-exact-sequence} to
@@ -193,7 +193,7 @@ $W_P\cap\operatorname{span}(G_H)$.  Rank--nullity gives the first equality
 after maximizing over $H$.  The second is the standard inverse relation
 between the relative dimension/length profile and relative generalized
 weights; it also follows directly from Theorem~\ref{thm:relative-weight-recovery}.
-\uses{prop:associated-pair, thm:relative-weight-recovery}%
+\uses{prop:associated-pair}%
 \proves{prop:relative-profile}%
 \end{proof}
 
@@ -218,6 +218,7 @@ we restore the labels specifying what the helpers supply.
 
 \subsection{Prescribed quotient operations}
 
+\ReaderScope{par:prescribed-quotient-domain}{Prescribed quotient operations}%
 The pair construction admits a useful general form.  For finite linear codes
 $K\subseteq D\leq\F_q^E$, let $\pi:D\to D/K$ be the quotient map.
 Given a finite $\F_q$-space $T$ and a linear map $B:T\to D/K$, put
@@ -237,6 +238,8 @@ Indeed an injective quotient image forces the lift image to be disjoint
 from $K$, and every $t$-dimensional subspace disjoint from $K$ supplies
 such a map after choosing a basis.
 
+\ReaderScopeEnd %
+\ReaderScope{par:composite-quotient-projection}{Composition of block quotients}%
 \begin{theorem}[Composition of quotient-labelled lifts]
 \label{thm:quotient-lifting-composition}
 \coverage{absent}%
@@ -270,6 +273,7 @@ levels, either order of substitution minimizes over the same compatible
 intermediate maps and the same sum of leaf costs.
 \proves{thm:quotient-lifting-composition}%
 \end{proof}
+\ReaderScopeEnd %
 
 No common extension field is needed here.  For heterogeneous injective
 encoders $e_i:V_i\hookrightarrow\F_q^{E_i}$ and a base-field-linear

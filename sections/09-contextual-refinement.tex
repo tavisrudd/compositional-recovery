@@ -338,6 +338,7 @@ for $J$, and all remaining columns for $P$. The surviving points of
 $T$ span it since $t\geq2$. Each inner dual distance is three by
 projectivity and a collinear triple on a line avoiding the omitted point.
 
+\ReaderScope{par:prescribed-label-direction}{Prescribed target label direction}%
 Write $\lambda$ for scalar cost, one on available points, two at the
 omission and zero at zero. The local cost of spanning $T$ is $t+1$
 since every local column lies outside $T$. Any prescribed target
@@ -347,6 +348,7 @@ onto $\langle s\rangle$. Conversely a rank-one target label needs
 at least $t$ local helpers to cover its kernel, by the same
 outside condition.
 
+\ReaderScopeEnd %
 For any outer dual $D$ let $p$ be the least external weight of a word
 with nonzero target entry. If none exists, $\varepsilon=\infty$.
 Otherwise a rank-one label map costs at best
@@ -409,6 +411,6 @@ When available, the coordinate functions of $T$ give cost $m$.
 Otherwise the rank-one construction gives $m+1$. Every nonzero
 external word has weight at least $p$, so the equation formula gives
 the asserted truncations.
-\uses{lem:outer-column-types,prop:prescribed-coset-composition,thm:minimal-support-confinement,thm:main,cor:bounded-contextual-state}%
+\uses{lem:outer-column-types,thm:ungated-ranked-confinement,thm:minimal-support-confinement,cor:bounded-contextual-state}%
 \proves{prop:plane-test}%
 \end{proof}

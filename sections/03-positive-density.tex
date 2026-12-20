@@ -162,7 +162,7 @@ $t$-dimensional target subspace is confined if and only if
 $r<\Gamma_{j,t}(O,I)$.  Below either threshold, restriction and zero-extension
 are inverse bijections on normalized systems and preserve exact helper
 supports.
-\end{theorem}
+\end{theorem}\ReaderCites{ZhangEtAl2019}\ReaderPlate{7}\ReaderInteractive{outside}
 
 \begin{proof}
 Write a recovery system as an $\F_q$-linear map
@@ -202,6 +202,7 @@ blocks outside $j$.  Restriction therefore preserves its target normalization
 and helper support.  Conversely, zero-extending an inner dual system remains
 orthogonal to every concatenated word, so the two operations are inverse with
 coefficients and supports unchanged.
+%
 \proves{thm:ungated-ranked-confinement}%
 \end{proof}
 
@@ -264,7 +265,7 @@ In particular, for each $r\geq0$,
 \]
 This is also equivalent to equality of the global and local success
 probabilities for every availability law and its local marginal.
-\end{theorem}
+\end{theorem}\ReaderPlate{7}\ReaderInteractive{outside}
 
 \begin{proof}
 A local helper set $A$ recovers $T$ precisely when $T\leq\operatorname{span}G_A$,
@@ -289,6 +290,7 @@ distance bound, including the case of no such word.
 Below $\varepsilon_{j,T}$ the same minimal sets decide success pointwise.
 At or above it, make exactly one smallest external minimal repair available.
 Global recovery succeeds and local recovery fails.
+%
 \proves{thm:minimal-support-confinement}%
 \end{proof}
 
@@ -329,7 +331,7 @@ same image code, dual code, target/helper nested pair, complete relative-weight
 hierarchy, dual distance, unlabelled normalized helper-support family, and
 zero-functional nonconfinement costs for every recoverable target subspace, but one
 fixed outer represented code gives different exact nonconfinement costs.
-\end{proposition}
+\end{proposition}\ReaderPlate{5}\ReaderInteractive{alignment}
 
 \begin{proof}
 Write the nonzero elements of $\F_4$ as
@@ -379,6 +381,7 @@ costs with the intermediate functional labels has changed.
 \proves{prop:functional-label-separation}%
 \end{proof}
 
+\ReaderScope{par:tower-operation-domain}{Prescribed operations in a tower}%
 Let $\F_q\subseteq L\subseteq M$ be a tower of finite fields.  Let $B$ be an
 $\F_q$-linear represented code with message space $L$, and let $A$ be an
 $L$-linear represented code with message space $M$.  The composite $A\circ B$
@@ -402,6 +405,8 @@ Thus $\phi$ is the trace-coordinate form of $\Phi$, and $\Lambda$ is the
 corresponding ordinary prescribed-coset cost $\lambda$.  The change of letters
 only distinguishes the two levels in the following substitution.
 
+\ReaderScopeEnd %
+\ReaderScope{par:tower-target-space}{Target normalization in a tower}%
 For the recovery-specific form, suppose that a target set in $A\circ B$ meets
 block $e$ in $P_e\subseteq E_B$.  Put $J_e=E_B\setminus P_e$ and
 $U_{P_e}=\operatorname{im}\phi_{B,P_e}$.  If $T\leq M$, let
@@ -415,11 +420,13 @@ following roles:
 \end{array}
 \]
 
+\ReaderScopeEnd %
+\ReaderScope{par:tower-operation-resumed}{Prescribed operations in a tower}%
 \begin{theorem}[Min--sum closure of prescribed-coset support costs]
 \label{prop:prescribed-coset-composition}
 \coverage{absent}%
 \imports{Zhang:tuple-coset-support,Aji:distributive-law}%
-\uses{thm:ungated-ranked-confinement}%
+%
 For every $\F_q$-linear map $c:T\to M$, the ordinary prescribed-coset cost is
 \begin{equation}
  \Lambda_{A\circ B,T}(c)=
@@ -443,7 +450,7 @@ parenthesization minimizes over the same intermediate labels and target
 contributions and sums the same leaf costs.  Storing minimizing target and
 helper lifts propagates one coefficient-level witness; retaining every witness
 requires the full lift sets rather than only the numerical minima.
-\end{theorem}
+\end{theorem}\ReaderCites{AjiMcEliece2000,ZhangEtAl2019}
 
 \begin{proof}
 A leaf-level lift $Y:T\to\F_q^{E_A\times E_B}$ determines intermediate maps
@@ -459,7 +466,7 @@ $X_e-U_e$ through $\phi_{B,J_e}$, independently in each block.  This proves
 stated witness semantics.  At three or more levels, either parenthesization
 eliminates the same intermediate arrays and target contributions, proving
 associativity.
-\uses{thm:ungated-ranked-confinement}%
+%
 \proves{prop:prescribed-coset-composition}%
 \end{proof}
 
@@ -483,6 +490,7 @@ Indeed, every nonzero intermediate coordinate map costs between
 $\delta_{B,T}$ and $R_{B,T}$.  Minimizing the number of nonzero intermediate
 coordinates proves the bounds; a one-coordinate outer realization attaining
 either extremum proves sharpness.
+\ReaderScopeEnd %
 
 \paragraph{Dual-distance recursion.}
 The same zero/nonzero-label split gives

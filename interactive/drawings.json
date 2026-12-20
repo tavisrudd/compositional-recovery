@@ -1,0 +1,24 @@
+{
+  "fig:information-hierarchy": {
+    "kind": "flow",
+    "classes": "recovery-flow hierarchy",
+    "order": [
+      "full",
+      "labels",
+      "supports",
+      "compose",
+      "reliability",
+      "rghw"
+    ]
+  },
+  "fig:ergodis-pipeline": {
+    "kind": "flow",
+    "classes": "recovery-flow pipeline",
+    "order": [
+      "input",
+      "compile",
+      "solve",
+      "output"
+    ]
+  }
+}

@@ -11,6 +11,10 @@ figures/information-hierarchy.tex
 flake.lock
 flake.nix
 formal-annotations.tex
+interactive/drawings.json
+interactive/figure.css
+interactive/figure.html
+interactive/figure.js
 lean/.gitignore
 lean/README.md
 lean/TavisRuddFiniteGeom/Papers/RecoveryStructures/AssociatedNestedCodePair.lean
@@ -25,6 +29,8 @@ lean/verification/check_formal_artifact.py
 lean/verification/claims.json
 lean/verification/expected_axioms.txt
 lean/verification/refresh_claim_digests.py
+notation/symbols.tex
+reader-annotations.tex
 refs.bib
 sections/01-complete-ports.tex
 sections/02-confinement-transfer.tex
