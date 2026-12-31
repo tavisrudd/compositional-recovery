@@ -1027,7 +1027,7 @@
   {sec:exact-recovery-optimization}
 \ReaderSymbol{sec:exact-recovery-optimization}{S=q^{st}}
   {Local label count}{Integer}
-  {The maximum number of local label maps in the stated complexity bound, with each block label space of dimension at most $s$.}
+  {The number of linear label maps from a rank-$t$ request to an inner label space of dimension $s$ over $\mathbb F_q$.}
   {}
   {sec:exact-recovery-optimization}
 \ReaderSymbol{sec:exact-recovery-optimization}{c-\iota_T}
@@ -1046,8 +1046,8 @@
   {}
   {sec:exact-recovery-optimization}
 \ReaderSymbol{sec:exact-recovery-optimization}{p_h}
-  {Resource price}{Dual variable}
-  {Price charged per use of helper $h$ in the fractional optimization.}
+  {Resource price}{Nonnegative price}
+  {The nonnegative price of using helper $h$. In the fractional service optimization it is the dual variable for the capacity $c_h$.}
   {}
   {sec:exact-recovery-optimization}
 \ReaderSymbol{sec:exact-recovery-optimization}{c_h}
@@ -1365,7 +1365,11 @@
 \ReaderUse{sec:confinement}{sec:introduction}{I}
 \ReaderUse{sec:confinement}{sec:introduction}{L}
 \ReaderUse{sec:confinement}{sec:introduction}{O}
-\ReaderUse{sec:confinement}{sec:introduction}{j}
+\ReaderSymbol{sec:confinement}{j}
+  {Target block}{Block index}
+  {The index of the block containing the targets. In the escape results the projection of the outer code onto this block is surjective. In the functional-dual formulas that open this section, $j$ instead runs over all blocks.}
+  {}
+  {sec:confinement}
 \ReaderUse{sec:confinement}{sec:recovery-equations}{T}
 \ReaderUse{sec:outer-distance-collapse}{sec:introduction}{I}
 \ReaderUse{sec:outer-distance-collapse}{sec:introduction}{L}
