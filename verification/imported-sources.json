@@ -27,25 +27,25 @@
     },
     "Zhang:tuple-coset-support": {
       "citation": "ZhangEtAl2019",
-      "pinpoint": "arXiv:1804.02692v1, Section IV-B, definition preceding Lemma 7",
+      "pinpoint": "arXiv:1804.02692v2, Section IV-B, first paragraph (p. 4), before Lemma 7",
       "used": "Minimum union support of representatives of a prescribed tuple of cosets, before maximization over tuples.",
       "conventions": [
         {
           "aspect": "domain and interpretation",
-          "requirement": "One fixed linear code and a prescribed tuple; repeated or zero cosets are permitted.",
-          "matched": "A basis of T turns a prescribed map into a tuple of cosets of the represented inner dual. Target normalization is an additional constraint proved in this manuscript."
+          "requirement": "A binary linear code and tau of its cosets, with one representative chosen from each. The source does not discuss repeated or zero cosets.",
+          "matched": "The manuscript makes the same definition over F_q and allows repeated and zero cosets; it proves what it needs directly. A basis of T turns a prescribed map into a tuple of cosets of the represented inner dual. Target normalization is an additional constraint proved in this manuscript."
         }
       ]
     },
     "Aji:distributive-law": {
       "citation": "AjiMcEliece2000",
-      "pinpoint": "Theorem 3.1 and Section III",
+      "pinpoint": "Section II, Table I, entry 7 (min-sum semiring, p. 327); Section III and Theorem 3.1 (pp. 330--333)",
       "used": "Conceptual message-passing principle specialized to finite min-sum elimination; the recovery recurrence is proved directly.",
       "conventions": [
         {
           "aspect": "domain and interpretation",
-          "requirement": "The combination and elimination operations satisfy the applicable distributive law.",
-          "matched": "Finite label sets use minimum and additive cost, with infinity for infeasibility; disjoint helper ownership makes costs additive."
+          "requirement": "Variables in finite sets, local kernels with values in a commutative semiring, and local domains that can be organized into a junction tree. Theorem 3.1 also requires a schedule whose message trellis has a path from every vertex to the target vertex.",
+          "matched": "Finite label sets use the min-sum semiring, with infinity for infeasibility; disjoint helper ownership makes costs additive. In the sequential recursion the domains {c_(i-1), b_i, c_i}, formed from partial sums and block labels, lie on a path and so form a junction tree. The manuscript proves the recursion directly and does not apply Theorem 3.1."
         }
       ]
     },
@@ -56,8 +56,8 @@
       "conventions": [
         {
           "aspect": "domain and interpretation",
-          "requirement": "A supplied tree decomposition and linear state spaces; construction cost must be accounted for separately.",
-          "matched": "The fixed-query proof derives U_S intersection V_S directly and charges local tables plus polynomial linear algebra. No equality with a minimal trellis for every recovery workload is claimed."
+          "requirement": "A linear code C and a tree decomposition of its index set. Equation (1), credited there to Forney, gives the minimal state space at an edge as C modulo the direct sum of its two one-sided subcodes. Theorem 3.4 reaches the minimal realization from any tree realization of C extending that decomposition.",
+          "matched": "For C the kernel of the total syndrome map, the quotient in equation (1) at cut S is isomorphic to U_S intersection V_S. The fixed-query proof derives this space directly and does its own cost accounting, charging local tables plus polynomial linear algebra. No equality with a minimal trellis for every recovery workload is claimed."
         }
       ]
     },
@@ -87,25 +87,13 @@
     },
     "Alfarano:minimal-service": {
       "citation": "AlfaranoRavagnaniSoljanin2022",
-      "pinpoint": "arXiv:2201.07503v2, Proposition 3.3",
-      "used": "Replacing a recovery support by an inclusion-minimal sub-support does not increase helper load.",
+      "pinpoint": "arXiv:2201.07503v2, Proposition 3.3 and its proof (p. 5)",
+      "used": "Restricting to inclusion-minimal recovery sets leaves the service rate region unchanged; the proof moves the flow on each recovery set to a minimal subset of it.",
       "conventions": [
         {
           "aspect": "domain and interpretation",
-          "requirement": "Recovery-set flow variables and nonnegative per-helper capacities.",
-          "matched": "The manuscript repeats the load-decreasing reassignment with a finite demand family and a radius cap; taking a sub-support preserves the cap."
-        }
-      ]
-    },
-    "MacWilliams:linear-GV": {
-      "citation": "MacWilliamsSloane1977",
-      "pinpoint": "Chapter 17, linear Gilbert--Varshamov argument",
-      "used": "Hamming-ball entropy estimate used in the displayed primal and dual first-moment construction.",
-      "conventions": [
-        {
-          "aspect": "domain and interpretation",
-          "requirement": "Fixed finite alphabet Q, rates strictly between zero and one, and strictly negative entropy exponents.",
-          "matched": "Choose H_Q(delta)<1-R and H_Q(delta_dual)<R; the two expected low-weight counts tend to zero simultaneously."
+          "requirement": "A rank-k generator matrix with no zero column, the k single-object demands, all recovery sets, and one common server capacity (capacity 1 in the proposition, scaled by Remark 2.6).",
+          "matched": "The manuscript extends the argument to a finite family of target-subspace demands, arbitrary nonnegative per-helper capacities, and a radius cap. It repeats the load-decreasing reassignment directly; taking a sub-support preserves the cap."
         }
       ]
     }

@@ -39,7 +39,6 @@ digraph manuscript {
   "Kashyap:linear-cut-state" [shape=note, fillcolor="#eeeeee"];
   "Luo:relative-Singleton" [shape=note, fillcolor="#eeeeee"];
   "Luo:relative-profile" [shape=note, fillcolor="#eeeeee"];
-  "MacWilliams:linear-GV" [shape=note, fillcolor="#eeeeee"];
   "Singer:projective-cycle" [shape=note, fillcolor="#eeeeee"];
   "Stanley:subspace-Mobius" [shape=note, fillcolor="#eeeeee"];
   "Zhang:tuple-coset-support" [shape=note, fillcolor="#eeeeee"];
@@ -52,7 +51,6 @@ digraph manuscript {
   "Luo:relative-profile" -> "prop:relative-profile" [style=dotted];
   "Luo:relative-profile" -> "thm:mds-thresholds" [style=dotted];
   "Luo:relative-profile" -> "thm:relative-weight-recovery" [style=dotted];
-  "MacWilliams:linear-GV" -> "cor:positive-density" [style=dotted];
   "Singer:projective-cycle" -> "prop:strict-weighted-transfer" [style=dotted];
   "Stanley:subspace-Mobius" -> "thm:projective-reliability" [style=dotted];
   "Zhang:tuple-coset-support" -> "prop:prescribed-coset-composition" [style=dotted];

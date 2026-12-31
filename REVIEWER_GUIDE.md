@@ -145,8 +145,8 @@ companion documentation.
   proves the projective-simplex results.
 
 The outside mathematical inputs are the standard RGHW hierarchy and relative
-Singleton bound, finite-field trace duality, the generalized-weight convention
-for cooperative recovery, and the random-linear-code existence argument. The
+Singleton bound, finite-field trace duality, and the generalized-weight
+convention for cooperative recovery. The
 bibliography identifies the sources used for the non-elementary coding-theory
 inputs.
 
