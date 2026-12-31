@@ -8,8 +8,6 @@ compositional_recovery.tex
 figures/ergodis-benchmark-highlights.tex
 figures/ergodis-pipeline.tex
 figures/information-hierarchy.tex
-flake.lock
-flake.nix
 formal-annotations.tex
 interactive/drawings.json
 interactive/figure.css
@@ -45,6 +43,8 @@ sections/07-verification-provenance.tex
 sections/08-conclusion.tex
 sections/09-contextual-refinement.tex
 sections/README.md
+toolchain/flake.lock
+toolchain/flake.nix
 verification/README.md
 verification/annotation_support.py
 verification/artifact-versions.json

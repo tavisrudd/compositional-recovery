@@ -78,7 +78,7 @@ module is part of that build.
 The release verifier
 
 ```text
-nix develop .#manuscript --command \
+nix develop path:./toolchain#manuscript --command \
   python3 verification/verify_release.py
 ```
 
@@ -139,7 +139,7 @@ the exact expected inventory is in `lean/verification/expected_axioms.txt`.
 Refresh the tracked PDF only through the deterministic path:
 
 ```text
-nix develop .#manuscript --command \
+nix develop path:./toolchain#manuscript --command \
   python3 verification/verify_release.py --update-pdf
 ```
 
