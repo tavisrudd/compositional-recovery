@@ -30,6 +30,7 @@ lean/verification/refresh_claim_digests.py
 notation/symbols.tex
 reader-annotations.tex
 refs.bib
+release-history.json
 sections/01-complete-ports.tex
 sections/02-confinement-transfer.tex
 sections/03-positive-density.tex
